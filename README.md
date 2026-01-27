@@ -46,10 +46,15 @@ The dataset was loaded using the `sklearn.datasets.load_iris` function and conve
 
 hw1-Preetha-D13/
 │
+
 ├── Assignment_1_EDA.ipynb # Jupyter Notebook containing analysis and visualizations
+
 ├── HW1_taskfile.pdf # Assignment problem statement
+
 ├── figs_results/ # Folder containing generated plots and figures
+
 ├── requirements.txt # List of Python dependencies
+
 └── README.md # Project documentation
 
 
@@ -71,19 +76,13 @@ For each numerical feature, the following statistics were computed:
 
 - Mean:  
   Measures central tendency  
-  \[
-  \bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i
-  \]
-
+ 
 - Median:  
   Robust measure of central tendency
 
 - Standard Deviation:  
   Measures dispersion  
-  \[
-  \sigma = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(x_i - \bar{x})^2}
-  \]
-
+ 
 - Minimum and Maximum values
 - Quartiles (Q1, Q2, Q3) and Interquartile Range (IQR)
 
