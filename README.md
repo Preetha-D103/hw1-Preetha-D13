@@ -76,19 +76,13 @@ For each numerical feature, the following statistics were computed:
 
 - Mean:  
   Measures central tendency  
-  \[
-  \bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i
-  \]
-
+ 
 - Median:  
   Robust measure of central tendency
 
 - Standard Deviation:  
   Measures dispersion  
-  \[
-  \sigma = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(x_i - \bar{x})^2}
-  \]
-
+ 
 - Minimum and Maximum values
 - Quartiles (Q1, Q2, Q3) and Interquartile Range (IQR)
 
