@@ -46,10 +46,15 @@ The dataset was loaded using the `sklearn.datasets.load_iris` function and conve
 
 hw1-Preetha-D13/
 │
+
 ├── Assignment_1_EDA.ipynb # Jupyter Notebook containing analysis and visualizations
+
 ├── HW1_taskfile.pdf # Assignment problem statement
+
 ├── figs_results/ # Folder containing generated plots and figures
+
 ├── requirements.txt # List of Python dependencies
+
 └── README.md # Project documentation
 
 
